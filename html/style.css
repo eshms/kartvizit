@@ -1,0 +1,44 @@
+.main-container {
+    background-color: #ffacd5;
+    color: #fff;
+    width: 80%; 
+}
+body {
+    display: flex;
+    justify-content: center; /* Yatayda ortalama */
+    align-items: center;    /* Dikeyde ortalama */
+    min-height: 100vh;      /* Sayfa yüksekliğinin tamamını kapla */
+    margin: 0;
+}
+
+.profile-section .profile-img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%; 
+    object-fit: cover;
+}
+
+.name-text, .job-text {
+    color: #ec318f;
+    font-size: 2rem;
+    margin-bottom: 0;
+}
+
+.social-links .bi {
+    color: #db0c85;
+    font-size: 50px;
+    margin-right: 100px;
+}
+
+.accordion-header .accordion-button {
+    background-color: #f8cdf8;
+    color: #000;
+}
+
+.accordion-header .accordion-button:hover {
+    background-color: #ee7bab;
+}
+
+.accordion-body {
+    background-color: #dabbf8;
+}
