@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <head>
+    <style>
+        i {
+            font-size: 30px; /* ikon boyutu */
+            margin-right: 10px; /* sağa boşluk */
+        }
+    
+    .accordion-header {
+  background-color: #f8cdf8;
+  border: none;
+  cursor: pointer;
+  padding: 15px;
+  width: 100%;
+  text-align: left;
+  font-size: 16px;
+  transition: background-color 0.3s;
+}
+
+.accordion-header:hover {
+  background-color: #fdadcf;
+}
+
+.accordion-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease-out;
+  background-color: #d4a6ff;
+  padding: 0 15px;
+
+  
+}
+
+.main-content {
+  display: flex;
+  /*align-items: flex-start; /* Dikey olarak üstten başlat */
+  justify-content: center; /* İstersen ortalayabilirsin */
+  gap: 50px; /* Profil ile accordion arası boşluk */
+  margin-top: 20px;
+}
+
+.profile-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Resim ve ikonlar ortalanır */
+}
+
+.accordion-section {
+  width: 250px; /* Accordion genişliği */
+}
+
+</style>
+
+</div>
+
+</head>
+
+</head>
+<body>
+    <div class="row align-items-center">
+        <!-- container tanımlama ve ayarları -->
+        <div class="container border p-300 my-300" style="background-color: #ffacd5; color: #fff;" style="max-width: 400px;" style="height: 200px;"> 
+  <div class="row align-items-start"> 
+
+            <!-- Sol taraf -->
+        <div class="col-md-4 text-center">
+        <img src="img/vesikalık.jpg" alt="Elif Sinem HAMEŞ fs-3" class="img-fluid mb-3">
+        <p style="color: #ec318f; font-size: 2rem;">Elif Sinem HAMEŞ</p>
+        <p style="color: #ec318f; font-size: 2rem;">COMPUTER ENGINEER</p>
+
+        <div class="d-flex justify-content-center gap-3 mt-3">
+            <a href="https://www.linkedin.com/in/elif-sinem-h-8a714323a/" target="_blank">
+            <i class="bi bi-linkedin fs-1" style="color:#db0c85;"></i>
+            </a>
+            
+            <a href="https://github.com/eshms" target="_blank">
+            <i class="bi bi-github fs-1" style="color:#db0c85;"></i>
+            </a>
+            
+            <a href="https://medium.com/@esinemhames" target="_blank">
+            <i class="bi bi-medium fs-1" style="color:#db0c85;"></i>
+            </a>
+        </div>
+        </div>
+
+    <!-- Sağ taraf -->
+<!-- Sağ taraf -->
+<div class="col-md-8">
+  <div class="accordion" id="accordionExample">
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+          ABOUT ME
+        </button>
+      </h2>
+      <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+        <div class="accordion-body">
+          <strong>I am Elif Sinem HAMES, a computer engineering student at ERU. I am interested in backend and AI.</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+          EDUCATION
+        </button>
+      </h2>
+      <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+        <div class="accordion-body">
+          <strong>ERU / ITU-CENG</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+          EXPERIENCES
+        </button>
+      </h2>
+      <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+        <div class="accordion-body">
+          <strong>I have a degree in Computer Engineering and experience developing software using Java, C# and Spring Boot. I've also worked on artificial intelligence and data processing projects, gaining experience in analytical problem-solving and data-driven application development.</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+          CONTACT
+        </button>
+      </h2>
+      <div id="collapseFour" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+        <div class="accordion-body">
+          <strong>esinemhames@gmail.com</strong>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+  <!-- JS kodu buraya -->
+       <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js">
+            const accHeaders = document.querySelectorAll('.accordion-header');
+
+        accHeaders.forEach(header => {
+        header.addEventListener('click', () => {
+            const content = header.nextElementSibling;
+
+        if (content.style.maxHeight) {
+             content.style.maxHeight = null; // Kapat
+        } else {
+      // Önce tümünü kapat
+      document.querySelectorAll('.accordion-content').forEach(c => c.style.maxHeight = null);
+      
+      content.style.maxHeight = content.scrollHeight + "px"; // Aç
+    }
+  });
+});
+</script>
+
+  
+</body>
+</html>
